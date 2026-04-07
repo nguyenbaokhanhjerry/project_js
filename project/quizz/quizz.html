@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz</title>
+    <link rel="stylesheet" href="quizz.css" />
+  </head>
+  <body>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <div class="header">
+      <div><strong>VocabApp</strong></div>
+      <div class="nav">
+        <a href="../homePage/homePage.html">DashBoard</a>
+        <a href="../categoriesPage/categories.html">Categories</a>
+        <a href="../flashCard/flashCard.html">FlashCard</a>
+        <a href="../quizz/quizz.html" class="active">Quiz</a>
+        <a href="../wordPage/wordPage.html">Word</a>
+      </div>
+      <button class="logout">Logout</button>
+    </div>
+    <div class="container" id="mainContainer">
+      <div class="page-header">
+        <h1 class="page-title">Vocabulary Quiz</h1>
+        <button class="start-btn" onclick="startQuiz()">Start Quiz</button>
+      </div>
+      <div class="select-box">
+        <select id="categoryFilter">
+          <option value="all">All Categories</option>
+        </select>
+      </div>
+      <div class="section-title">Quiz History</div>
+      <div class="history-box">
+        <div class="history-header">
+          <div>DATE</div>
+          <div>CATEGORY</div>
+          <div>SCORE</div>
+        </div>
+        <div id="historyList">
+          <div class="history-item">
+            <div>—</div>
+            <div>—</div>
+            <div>—</div>
+          </div>
+        </div>
+        <div id="historyPagination"></div>
+      </div>
+    </div>
+    <div class="footer">&copy; 2024 VocabApp. All rights reserved.</div>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="quizz.js"></script>
+  </body>
+</html>

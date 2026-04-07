@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <link rel="stylesheet" href="flashCard.css" />
+  <body>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <div class="header">
+      <div>
+        <strong>VocabApp</strong>
+      </div>
+      <div class="nav">
+        <a href="../homePage/homePage.html">DashBoard</a>
+        <a href="../categoriesPage/categories.html">Categories</a>
+        <a href="../flashCard/flashCard.html" class="active">FlashCard</a>
+        <a href="../quizz/quizz.html">Quiz</a>
+        <a href="../wordPage/wordPage.html">Word</a>
+      </div>
+      <button class="logout">Logout</button>
+    </div>
+    <div class="container">
+      <h1 class="page-title">Flashcard Learning</h1>
+
+      <div class="select-box">
+        <select id="categoryFilter">
+          <option value="all">All Categories</option>
+        </select>
+      </div>
+
+      <div class="flashcard-container" onclick="flipCard()">
+        <div class="flashcard" id="flashcard">
+          <div class="flashcard-front" id="front">No words available</div>
+          <div class="flashcard-back" id="back"></div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button class="btn btn-prev" onclick="prevCard()">Previous</button>
+        <button class="btn btn-learned" onclick="markAsLearned()">
+          Mark as Learned
+        </button>
+        <button class="btn btn-next" onclick="nextCard()">Next</button>
+      </div>
+
+      <div class="progress-section">
+        <div class="progress-label">
+          <span>Progress</span>
+          <span id="progressText">0/0</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+      </div>
+
+      <div class="word-list">
+        <table>
+          <thead>
+            <tr>
+              <th>WORD</th>
+              <th>MEANING</th>
+              <th>STATUS</th>
+            </tr>
+          </thead>
+          <tbody id="wordListBody"></tbody>
+        </table>
+        <div id="listPagination"></div>
+      </div>
+    </div>
+
+    <footer>&copy; 2024 VocabApp. All rights reserved.</footer>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="flashCard.js"></script>
+  </body>
+</html>

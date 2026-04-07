@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vocabulary</title>
+    <link rel="stylesheet" href="wordPage.css" />
+  </head>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <body>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <div class="header">
+      <div class="logo">VocabApp</div>
+      <div class="nav">
+        <a href="../homePage/homePage.html">DashBoard</a>
+        <a href="../categoriesPage/categories.html">Categories</a>
+        <a href="../flashCard/flashCard.html">FlashCard</a>
+        <a href="../quizz/quizz.html">Quiz</a>
+        <a href="../wordPage/wordPage.html" class="active">Word</a>
+      </div>
+      <button class="logout">Logout</button>
+    </div>
+    <div class="app">
+      <div class="container">
+        <div class="header">
+          <h2>Vocabulary Words</h2>
+          <button class="add-btn">Add New Word</button>
+        </div>
+
+        <div class="filter-bar">
+          <select id="category-filter">
+            <option value="all">All Categories</option>
+          </select>
+        </div>
+
+        <div class="search-wrap">
+          <input type="text" placeholder="Search vocabulary..." />
+        </div>
+
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>WORD</th>
+                <th>MEANING</th>
+                <th>CATEGORY</th>
+                <th>ACTIONS</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+    <script src="wordPage.js"></script>
+  </body>
+</html>
